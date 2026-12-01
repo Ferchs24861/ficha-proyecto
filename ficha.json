@@ -1,0 +1,6 @@
+{
+  "alias": "Desarrolladora en Puebla",
+  "proyecto": "Simulador de paginación de memoria",
+  "descripcion": "Programa que simula una memoria RAM de 64 KB dividida en 16 marcos de 4 KB, donde se cargan y liberan procesos mediante paginación, mostrando el estado de los marcos en cada operación.",
+  "tecnologias": ["Phyton", "Paginación", "Gestión de memoria", "Consola"]
+}
